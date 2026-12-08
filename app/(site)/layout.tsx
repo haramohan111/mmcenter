@@ -25,6 +25,7 @@ export const viewport: Viewport = { themeColor: "#08364a" };
 export default function SiteLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" data-scroll-behavior="smooth" suppressHydrationWarning>
+      <meta name="google-site-verification" content="vrnpeWeq0JdCvW4MWWQOoQJwh_Sr4fbuAhCza90GFqE" />
       <body>{children}</body>
     </html>
   );
